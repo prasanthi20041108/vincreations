@@ -1,0 +1,2102 @@
+.artist-registration-page {
+  min-height: 70vh;
+  color: #f4f0e8;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(166, 112, 31, 0.06), transparent 35%),
+    #080a0e;
+}
+
+.artist-registration-container {
+  width: min(1320px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.artist-registration-hero {
+  position: relative;
+  min-height: 200px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(226, 178, 51, 0.55);
+  background: #08090d;
+}
+
+.artist-registration-hero > img,
+.artist-registration-hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.artist-registration-hero > img {
+  object-fit: cover;
+  object-position: center 42%;
+  opacity: 0.55;
+}
+
+.artist-registration-hero-shade {
+  background:
+    linear-gradient(90deg, rgba(6, 8, 12, 0.97) 0%, rgba(6, 8, 12, 0.83) 34%, rgba(6, 8, 12, 0.31) 72%, rgba(6, 8, 12, 0.84) 100%),
+    linear-gradient(0deg, rgba(7, 9, 13, 0.67), transparent 70%);
+}
+
+.artist-registration-hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 200px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-top: 77px;
+  padding-bottom: 17px;
+}
+
+.artist-registration-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  color: #d7ae3e;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.artist-registration-eyebrow > span {
+  width: 20px;
+  height: 1px;
+  background: #d7ae3e;
+}
+
+.artist-registration-hero h1 {
+  max-width: 720px;
+  margin: 0;
+  color: #f6f2e9;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(35px, 4.4vw, 54px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+.artist-registration-hero h1 em {
+  color: #e6b737;
+  font-style: normal;
+}
+
+.artist-registration-hero-content > div > p:last-child {
+  max-width: 690px;
+  margin: 8px 0 0;
+  color: #d2cec5;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.artist-registration-benefits {
+  display: grid;
+  flex: 0 0 auto;
+  gap: 9px;
+  margin: 15px 0 0;
+  padding: 0;
+  color: #f2ebda;
+  list-style: none;
+  font-size: 10px;
+}
+
+.artist-registration-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.artist-registration-benefits svg {
+  color: #e3b83c;
+  font-size: 13px;
+}
+
+.artist-registration-progress {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 5px;
+  padding: 15px 0 18px;
+  border-bottom: 1px solid rgba(223, 174, 45, 0.22);
+}
+
+.artist-registration-progress::before {
+  position: absolute;
+  top: 29px;
+  right: 8.3%;
+  left: 8.3%;
+  height: 1px;
+  background: linear-gradient(90deg, #d9aa2d 0%, #d9aa2d 5%, rgba(206, 204, 198, 0.47) 5%, rgba(206, 204, 198, 0.47) 100%);
+  content: "";
+}
+
+.registration-progress-step {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  min-width: 0;
+  color: #c9c4b8;
+  text-align: center;
+}
+
+.registration-progress-marker {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border: 1px solid #888a8c;
+  border-radius: 50%;
+  color: #15171a;
+  background: #c9c9c7;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.registration-progress-step.is-active .registration-progress-marker,
+.registration-progress-step.is-complete .registration-progress-marker {
+  border-color: #e5b72f;
+  color: #17130a;
+  background: linear-gradient(135deg, #f8d455, #d9a51d);
+  box-shadow: 0 0 13px rgba(230, 184, 50, 0.3);
+}
+
+.registration-progress-step.is-complete .registration-progress-marker {
+  border-color: #77b846;
+  color: #10220a;
+  background: #82bf4f;
+}
+
+.registration-progress-label {
+  color: inherit;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.registration-progress-step.is-active .registration-progress-label,
+.registration-progress-step.is-complete .registration-progress-label {
+  color: #e9c34b;
+}
+
+.artist-register-columns,
+.artist-wizard-columns {
+  display: grid;
+  align-items: start;
+  gap: 14px;
+  padding: 14px 0 18px;
+}
+
+.artist-register-columns {
+  grid-template-columns: minmax(200px, 0.8fr) minmax(0, 2.2fr) minmax(200px, 0.82fr);
+}
+
+.artist-wizard-columns {
+  grid-template-columns: minmax(185px, 0.75fr) minmax(0, 2.5fr) minmax(205px, 0.84fr);
+}
+
+.artist-registration-main {
+  min-width: 0;
+}
+
+.why-register-panel,
+.registration-step-list,
+.registration-live-preview,
+.artist-registration-panel {
+  border: 1px solid rgba(220, 171, 40, 0.42);
+  border-radius: 6px;
+  background:
+    linear-gradient(145deg, rgba(26, 24, 20, 0.94), rgba(11, 12, 15, 0.98) 66%),
+    #0d0f12;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.32);
+}
+
+.why-register-panel {
+  overflow: hidden;
+  padding: 15px 13px 0;
+}
+
+.why-register-panel h2,
+.registration-step-list h2,
+.registration-live-preview h2 {
+  margin: 0;
+  color: #f1ede4;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.why-register-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.why-register-panel h2 svg {
+  color: #e1b333;
+}
+
+.why-register-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-bottom: 13px;
+}
+
+.why-register-item > span {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(219, 171, 42, 0.47);
+  border-radius: 50%;
+  color: #e5b833;
+  background: rgba(209, 157, 31, 0.09);
+  font-size: 12px;
+}
+
+.why-register-item p {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+}
+
+.why-register-item strong {
+  color: #eee8dd;
+  font-size: 10px;
+}
+
+.why-register-item small {
+  color: #aba89f;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.why-register-image {
+  position: relative;
+  height: 108px;
+  margin: 10px -13px 0;
+  overflow: hidden;
+  background: #19130a;
+}
+
+.why-register-image::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(5, 6, 8, 0.88), transparent 78%);
+  content: "";
+}
+
+.why-register-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.8;
+}
+
+.why-register-image span {
+  position: absolute;
+  z-index: 1;
+  bottom: 8px;
+  left: 11px;
+  color: #e4bc4d;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.registration-step-list {
+  padding: 14px 12px;
+}
+
+.registration-step-list h2 {
+  padding-bottom: 11px;
+  border-bottom: 1px solid rgba(220, 171, 40, 0.3);
+}
+
+.registration-step-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(217, 180, 103, 0.09);
+  color: #c9c3b9;
+}
+
+.registration-step-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.registration-step-number {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #858585;
+  border-radius: 50%;
+  color: #ddd8cc;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.registration-step-item.is-active .registration-step-number,
+.registration-step-item.is-complete .registration-step-number {
+  border-color: #e7b833;
+  color: #17130a;
+  background: #e7b833;
+}
+
+.registration-step-item.is-complete .registration-step-number {
+  border-color: #82bf4f;
+  background: #82bf4f;
+}
+
+.registration-step-item > span:last-child {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.registration-step-item strong {
+  color: #ece7dc;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.registration-step-item small {
+  color: #a5a197;
+  font-size: 8px;
+}
+
+.registration-step-item.is-active strong,
+.registration-step-item.is-complete strong {
+  color: #e8c144;
+}
+
+.artist-registration-panel {
+  min-width: 0;
+  padding: 14px;
+}
+
+.artist-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: -1px -1px 13px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid rgba(220, 171, 40, 0.32);
+}
+
+.artist-panel-heading > span:first-child {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(226, 182, 50, 0.46);
+  border-radius: 4px;
+  color: #e4b734;
+  background: rgba(211, 157, 30, 0.11);
+}
+
+.artist-panel-heading h2 {
+  margin: 0;
+  color: #f1ede4;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.artist-panel-heading p {
+  margin: 3px 0 0;
+  color: #a7a399;
+  font-size: 8px;
+}
+
+.artist-existing-account {
+  margin-left: auto;
+  color: #b7b0a3;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.artist-existing-account a,
+.artist-terms-checkbox a {
+  color: #e4b933;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.artist-existing-account a:hover,
+.artist-terms-checkbox a:hover {
+  color: #f7d15a;
+}
+
+.artist-registration-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px 14px;
+}
+
+.artist-form-field {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  color: #e4dfd5;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.artist-form-field > span:first-child b,
+.artist-language-field legend b,
+.artist-profile-photo-field strong b {
+  color: #e6bd3d;
+  font-size: 11px;
+}
+
+.artist-form-field input,
+.artist-form-field select,
+.artist-form-field textarea,
+.artist-phone-input,
+.artist-input-icon {
+  width: 100%;
+  min-width: 0;
+  min-height: 34px;
+  padding: 8px 10px;
+  border: 1px solid rgba(203, 198, 186, 0.43);
+  border-radius: 4px;
+  outline: 0;
+  color: #f0ece4;
+  background: linear-gradient(180deg, #1d1e20, #101215);
+  font: inherit;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.artist-form-field input:focus,
+.artist-form-field select:focus,
+.artist-form-field textarea:focus,
+.artist-phone-input:focus-within,
+.artist-input-icon:focus-within {
+  border-color: #e2b83b;
+  box-shadow: 0 0 0 2px rgba(226, 184, 59, 0.1);
+}
+
+.artist-form-field input::placeholder,
+.artist-form-field textarea::placeholder {
+  color: #99958d;
+}
+
+.artist-form-field select {
+  padding-right: 28px;
+}
+
+.artist-form-field select option {
+  color: #f0ece4;
+  background: #14171b;
+}
+
+.artist-form-field textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.artist-field-hint {
+  color: #8d8a82;
+  font-size: 8px;
+  font-weight: 400;
+}
+
+.artist-phone-input {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+}
+
+.artist-phone-input > span:nth-child(2) {
+  color: #d6cdb9;
+  white-space: nowrap;
+}
+
+.artist-phone-input input {
+  min-width: 0;
+  min-height: 32px;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: #f0ece4;
+  background: transparent;
+  font: inherit;
+  font-size: 9px;
+}
+
+.artist-field-wide {
+  grid-column: 1 / -1;
+}
+
+.artist-terms-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  grid-column: 1 / -1;
+  color: #cfc9bd;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.artist-terms-checkbox input {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  margin: 1px 0 0;
+  accent-color: #e5b52f;
+}
+
+.artist-form-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid rgba(244, 117, 101, 0.38);
+  border-radius: 3px;
+  color: #ffb1a5;
+  background: rgba(103, 22, 18, 0.22);
+  font-size: 9px;
+}
+
+.artist-continue-button,
+.artist-back-button {
+  display: inline-flex;
+  min-height: 37px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 14px;
+  border: 1px solid #d5aa2c;
+  border-radius: 4px;
+  color: #16130a;
+  background: linear-gradient(135deg, #f9d247, #dfaa1b);
+  font-size: 9px;
+  font-weight: 700;
+  transition: filter 150ms ease, transform 150ms ease;
+}
+
+.artist-continue-button:hover {
+  color: #16130a;
+  filter: brightness(1.09);
+  transform: translateY(-1px);
+}
+
+.artist-continue-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.56;
+  transform: none;
+}
+
+.artist-continue-button svg,
+.artist-back-button svg {
+  font-size: 10px;
+}
+
+.artist-create-account-button {
+  min-height: 42px;
+  grid-column: 1 / -1;
+  width: min(100%, 520px);
+  justify-self: center;
+  border-radius: 24px;
+  font-size: 11px;
+}
+
+.artist-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  grid-column: 1 / -1;
+  margin-top: 3px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(220, 171, 40, 0.2);
+}
+
+.artist-back-button {
+  color: #e1c052;
+  background: transparent;
+}
+
+.artist-back-button:hover {
+  color: #f4d66c;
+  background: rgba(212, 166, 37, 0.09);
+}
+
+.artist-popular-categories {
+  padding: 0 0 22px;
+}
+
+.artist-popular-categories h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  color: #eee9dd;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 19px;
+}
+
+.artist-popular-categories h2 svg {
+  color: #e6ba36;
+  font-size: 15px;
+}
+
+.artist-category-cards {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.artist-category-cards button {
+  position: relative;
+  display: flex;
+  min-height: 105px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  overflow: hidden;
+  padding: 7px;
+  border: 1px solid rgba(217, 170, 45, 0.42);
+  border-radius: 4px;
+  color: #f5f1e8;
+  background: #111317;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 12px;
+  font-weight: 700;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.artist-category-cards button::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(4, 5, 7, 0.94), rgba(4, 5, 7, 0.05) 80%);
+  content: "";
+}
+
+.artist-category-cards button img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.64;
+  transition: transform 230ms ease;
+}
+
+.artist-category-cards button span {
+  position: relative;
+  z-index: 1;
+}
+
+.artist-category-cards button:hover,
+.artist-category-cards button.is-selected {
+  border-color: #f0c43f;
+  transform: translateY(-2px);
+}
+
+.artist-category-cards button:hover img,
+.artist-category-cards button.is-selected img {
+  transform: scale(1.06);
+  opacity: 0.88;
+}
+
+.artist-language-field,
+.artist-availability-field,
+.artist-skills-field {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.artist-language-field legend,
+.artist-availability-field legend,
+.artist-skills-field legend {
+  float: none;
+  width: 100%;
+  margin: 0 0 7px;
+  padding: 0;
+  color: #e6e0d4;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.artist-language-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.artist-language-options button {
+  display: inline-flex;
+  min-height: 27px;
+  align-items: center;
+  gap: 4px;
+  padding: 0 8px;
+  border: 1px solid rgba(207, 199, 183, 0.35);
+  border-radius: 16px;
+  color: #d6d0c4;
+  background: #121519;
+  font-size: 8px;
+}
+
+.artist-language-options button.is-selected {
+  border-color: #dbae31;
+  color: #f3d366;
+  background: rgba(210, 165, 42, 0.12);
+}
+
+.artist-language-options button svg {
+  font-size: 7px;
+}
+
+.artist-availability-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 9px 13px;
+}
+
+.artist-availability-field legend {
+  flex-basis: 100%;
+}
+
+.artist-availability-field label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #cbc5b9;
+  font-size: 8px;
+}
+
+.artist-availability-field input {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: #e4b83a;
+}
+
+.artist-skills-field legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.artist-skills-field legend svg {
+  color: #e5b83a;
+}
+
+.artist-skills-field legend small {
+  color: #969186;
+  font-size: 8px;
+  font-weight: 400;
+}
+
+.artist-skill-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.artist-skill-grid label {
+  display: flex;
+  min-height: 30px;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 7px;
+  border: 1px solid rgba(206, 198, 182, 0.23);
+  border-radius: 3px;
+  color: #c7c1b6;
+  background: #121519;
+  cursor: pointer;
+  font-size: 8px;
+}
+
+.artist-skill-grid label.is-selected {
+  border-color: rgba(223, 180, 45, 0.7);
+  color: #edcc61;
+  background: rgba(210, 165, 42, 0.1);
+}
+
+.artist-skill-grid input {
+  width: 12px;
+  height: 12px;
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: #e4b83a;
+}
+
+.artist-projects-field {
+  min-width: 0;
+  padding-top: 10px;
+  border-top: 1px solid rgba(220, 171, 40, 0.23);
+}
+
+.artist-project-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.artist-project-heading h3,
+.artist-upload-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: #eee8dc;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+}
+
+.artist-project-heading h3 svg,
+.artist-upload-heading h3 svg {
+  color: #e4b632;
+  font-size: 12px;
+}
+
+.artist-project-heading p,
+.artist-upload-heading p {
+  margin: 3px 0 0;
+  color: #9c978d;
+  font-size: 8px;
+}
+
+.artist-project-heading > button {
+  display: inline-flex;
+  min-height: 27px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 5px;
+  padding: 0 8px;
+  border: 1px solid #d2a82c;
+  border-radius: 3px;
+  color: #eac34c;
+  background: transparent;
+  font-size: 8px;
+}
+
+.artist-project-row {
+  display: grid;
+  grid-template-columns: 1.3fr 0.85fr 1fr 0.55fr 24px;
+  align-items: end;
+  gap: 7px;
+  margin-bottom: 7px;
+}
+
+.artist-project-row .artist-form-field {
+  font-size: 7px;
+}
+
+.artist-project-row .artist-form-field input,
+.artist-project-row .artist-form-field select {
+  min-height: 29px;
+  padding: 6px;
+  font-size: 8px;
+}
+
+.artist-remove-project {
+  display: grid;
+  width: 24px;
+  height: 29px;
+  place-items: center;
+  border: 1px solid rgba(223, 90, 77, 0.43);
+  border-radius: 3px;
+  color: #ed8274;
+  background: transparent;
+  font-size: 9px;
+}
+
+.artist-empty-projects {
+  margin: 0 0 5px;
+  color: #8e8a82;
+  font-size: 8px;
+}
+
+.registration-live-preview {
+  padding: 13px;
+  text-align: center;
+}
+
+.registration-preview-label {
+  margin: 0 0 10px;
+  color: #d7b443;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.registration-preview-photo {
+  width: 84px;
+  height: 84px;
+  border: 2px solid rgba(220, 175, 47, 0.75);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.registration-live-preview h2 {
+  margin-top: 9px;
+  font-size: 18px;
+}
+
+.registration-live-preview > p:not(.registration-preview-label) {
+  margin: 4px 0 10px;
+  color: #b7b1a4;
+  font-size: 8px;
+}
+
+.registration-live-preview > p span {
+  color: #d9b540;
+}
+
+.registration-preview-status,
+.registration-preview-plan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 7px 5px;
+  border: 1px solid rgba(215, 177, 52, 0.28);
+  border-radius: 3px;
+  color: #e4c550;
+  background: rgba(207, 158, 30, 0.08);
+  font-size: 8px;
+}
+
+.registration-preview-status svg,
+.registration-preview-plan svg {
+  font-size: 10px;
+}
+
+.registration-preview-completion {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px;
+  margin-top: 14px;
+  color: #b8b2a7;
+  text-align: left;
+  font-size: 8px;
+}
+
+.registration-preview-completion strong {
+  color: #d8bd69;
+  font-size: 8px;
+}
+
+.registration-preview-completion i {
+  height: 5px;
+  grid-column: 1 / -1;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #303238;
+}
+
+.registration-preview-completion i span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #b88d1d, #f4d04c);
+}
+
+.artist-profile-photo-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 1px dashed rgba(215, 173, 47, 0.45);
+  border-radius: 4px;
+  background: rgba(7, 9, 12, 0.5);
+}
+
+.artist-profile-photo-field > div {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+}
+
+.artist-profile-photo-field strong {
+  color: #e3ddd1;
+  font-size: 9px;
+}
+
+.artist-profile-photo-field small {
+  color: #99948a;
+  font-size: 8px;
+}
+
+.artist-profile-photo-field > img {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #d2a82c;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.artist-upload-control {
+  display: inline-flex;
+  min-height: 31px;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  border: 1px solid #d2a82c;
+  border-radius: 3px;
+  color: #e9c347;
+  cursor: pointer;
+  font-size: 8px;
+}
+
+.artist-upload-control input,
+.artist-file-drop input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.artist-upload-control svg {
+  font-size: 10px;
+}
+
+.artist-upload-form {
+  display: grid;
+  gap: 10px;
+}
+
+.artist-upload-section {
+  padding: 11px;
+  border: 1px solid rgba(218, 172, 44, 0.34);
+  border-radius: 4px;
+  background: rgba(5, 7, 10, 0.45);
+}
+
+.artist-upload-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.artist-upload-heading > strong {
+  color: #e5bd42;
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.artist-upload-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.artist-upload-gallery figure {
+  position: relative;
+  min-width: 0;
+  height: 95px;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(223, 179, 44, 0.36);
+  border-radius: 4px;
+  background: #14171b;
+}
+
+.artist-upload-gallery figure img,
+.artist-upload-gallery figure video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.artist-upload-gallery figure figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  padding: 12px 5px 4px;
+  color: #f4f0e8;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.87));
+  font-size: 7px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.artist-upload-gallery figure button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  color: white;
+  background: rgba(7, 8, 9, 0.7);
+  font-size: 8px;
+}
+
+.artist-file-drop {
+  position: relative;
+  display: flex;
+  min-height: 95px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px;
+  border: 1px dashed rgba(230, 185, 49, 0.64);
+  border-radius: 4px;
+  color: #e6ba3d;
+  background: rgba(208, 157, 30, 0.045);
+  cursor: pointer;
+  text-align: center;
+}
+
+.artist-file-drop:hover,
+.artist-file-drop:focus-within {
+  background: rgba(208, 157, 30, 0.12);
+}
+
+.artist-file-drop > svg {
+  font-size: 16px;
+}
+
+.artist-file-drop strong {
+  color: #e9cd70;
+  font-size: 8px;
+}
+
+.artist-file-drop small {
+  color: #9e988d;
+  font-size: 7px;
+}
+
+.artist-video-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.artist-video-gallery figure {
+  height: 112px;
+}
+
+.artist-showreel-section .artist-upload-heading h3 small {
+  color: #e4b83b;
+  font-family: inherit;
+  font-size: 8px;
+}
+
+.artist-showreel-drop {
+  min-height: 70px;
+}
+
+.artist-showreel-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border: 1px solid rgba(217, 180, 103, 0.25);
+  border-radius: 3px;
+  color: #e0b631;
+  background: #111419;
+}
+
+.artist-showreel-file > svg {
+  font-size: 15px;
+}
+
+.artist-showreel-file > span {
+  display: grid;
+  flex: 1;
+  gap: 3px;
+  min-width: 0;
+}
+
+.artist-showreel-file strong {
+  overflow: hidden;
+  color: #e7e1d6;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.artist-showreel-file small {
+  color: #979187;
+  font-size: 8px;
+}
+
+.artist-showreel-file button {
+  border: 0;
+  color: #ef8175;
+  background: transparent;
+}
+
+.artist-membership-panel {
+  padding: 12px;
+}
+
+.artist-membership-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.artist-membership-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  padding: 13px 9px 10px;
+  border: 1px solid rgba(206, 198, 182, 0.35);
+  border-radius: 6px;
+  color: #e9e4d9;
+  background: linear-gradient(180deg, #1a1b1e, #0d0f12);
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+}
+
+.artist-membership-card:hover {
+  transform: translateY(-2px);
+  border-color: #e3b638;
+}
+
+.artist-membership-card.is-selected {
+  border-color: #f1c53d;
+  box-shadow: 0 0 0 1px rgba(243, 197, 61, 0.23), 0 0 20px rgba(226, 179, 42, 0.15);
+}
+
+.artist-membership-card input {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  width: 13px;
+  height: 13px;
+  accent-color: #efc13c;
+}
+
+.artist-plan-ribbon {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  padding: 3px 8px;
+  border-radius: 12px;
+  color: #181308;
+  background: #ebbd36;
+  font-size: 7px;
+  font-weight: 800;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.artist-plan-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  margin-bottom: 7px;
+  border: 1px solid rgba(218, 175, 47, 0.35);
+  border-radius: 50%;
+  color: #e6b932;
+  font-size: 15px;
+}
+
+.plan-featured .artist-plan-icon {
+  color: #dc84df;
+}
+
+.artist-plan-name {
+  color: #f3eee4;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 19px;
+}
+
+.artist-plan-detail {
+  min-height: 30px;
+  margin-top: 4px;
+  color: #a8a398;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.artist-plan-price {
+  width: 100%;
+  margin: 8px 0;
+  padding: 9px 0;
+  border-top: 1px solid rgba(217, 180, 103, 0.15);
+  border-bottom: 1px solid rgba(217, 180, 103, 0.15);
+  color: #f3cf54;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.artist-plan-price small {
+  display: block;
+  margin-top: 2px;
+  color: #b8b1a4;
+  font-size: 7px;
+  font-weight: 400;
+}
+
+.artist-plan-features {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  width: 100%;
+  flex: 1;
+  text-align: left;
+}
+
+.artist-plan-features > span {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  color: #d4cfc4;
+  font-size: 7px;
+  line-height: 1.35;
+}
+
+.artist-plan-features svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #8bcc42;
+  font-size: 8px;
+}
+
+.artist-plan-select {
+  display: flex;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  margin-top: 10px;
+  border: 1px solid rgba(220, 172, 45, 0.46);
+  border-radius: 18px;
+  color: #e1bd4b;
+  font-size: 8px;
+}
+
+.artist-membership-card.is-selected .artist-plan-select {
+  color: #17130a;
+  background: #e8bc38;
+}
+
+.artist-membership-benefits {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid rgba(217, 180, 103, 0.18);
+  border-radius: 3px;
+  color: #c7c1b5;
+  font-size: 8px;
+}
+
+.artist-membership-benefits strong {
+  color: #e8dcae;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 14px;
+}
+
+.artist-membership-benefits span {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.artist-membership-benefits svg {
+  color: #e3b734;
+  font-size: 13px;
+}
+
+.artist-review-panel {
+  display: grid;
+  gap: 9px;
+}
+
+.artist-review-panel > .artist-panel-heading {
+  margin-bottom: 4px;
+}
+
+.artist-review-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  border: 1px solid rgba(221, 175, 47, 0.3);
+  border-radius: 4px;
+  background: rgba(207, 157, 32, 0.06);
+}
+
+.artist-review-card > img {
+  width: 52px;
+  height: 52px;
+  border: 1px solid #d5ad34;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.artist-review-card > div {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+}
+
+.artist-review-card strong {
+  color: #f0e9dd;
+  font-size: 11px;
+}
+
+.artist-review-card span,
+.artist-review-card small {
+  color: #b7b0a3;
+  font-size: 8px;
+}
+
+.artist-review-card > a,
+.artist-review-section-heading > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #e1b83c;
+  font-size: 8px;
+}
+
+.artist-review-section {
+  padding: 10px;
+  border: 1px solid rgba(220, 171, 40, 0.25);
+  border-radius: 4px;
+  background: rgba(6, 8, 10, 0.5);
+}
+
+.artist-review-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.artist-review-section-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: #ebe6db;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 14px;
+}
+
+.artist-review-section-heading h3 svg {
+  color: #e3b638;
+  font-size: 10px;
+}
+
+.artist-review-section dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px 12px;
+  margin: 0;
+}
+
+.artist-review-section dl > div {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  gap: 5px;
+  font-size: 8px;
+}
+
+.artist-review-section dt {
+  color: #99948b;
+}
+
+.artist-review-section dd {
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: #ded8cc;
+}
+
+.artist-review-thumbnail-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.artist-review-thumbnail-row img {
+  width: 53px;
+  height: 46px;
+  border: 1px solid rgba(221, 175, 47, 0.4);
+  border-radius: 3px;
+  object-fit: cover;
+}
+
+.artist-review-thumbnail-row span {
+  margin-left: auto;
+  color: #b8b1a4;
+  font-size: 8px;
+}
+
+.artist-review-membership > p {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  color: #e5c34c;
+  font-size: 10px;
+}
+
+.artist-review-membership > p span {
+  color: #c8c0b1;
+  font-size: 8px;
+}
+
+.artist-review-submit {
+  display: grid;
+  gap: 10px;
+}
+
+.artist-review-submit .artist-form-actions {
+  margin-top: 0;
+}
+
+.artist-registration-success-page {
+  padding-bottom: 35px;
+}
+
+.artist-success-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.8fr);
+  gap: 14px;
+  padding-top: 19px;
+}
+
+.artist-success-main,
+.artist-success-next,
+.artist-submission-summary {
+  border: 1px solid rgba(220, 171, 40, 0.39);
+  border-radius: 5px;
+  background: linear-gradient(145deg, #171711, #0d0f12);
+}
+
+.artist-success-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  text-align: center;
+}
+
+.artist-success-check {
+  color: #6ec64b;
+  font-size: 62px;
+  filter: drop-shadow(0 0 15px rgba(76, 195, 59, 0.3));
+}
+
+.artist-success-main h2 {
+  margin: 10px 0 3px;
+  color: #f1ece2;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 29px;
+}
+
+.artist-success-main h2 em {
+  color: #eac143;
+  font-style: normal;
+}
+
+.artist-success-main > p {
+  max-width: 500px;
+  margin: 2px 0 9px;
+  color: #bab4a8;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.artist-pending-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 5px 0 9px;
+  padding: 8px 14px;
+  border: 1px solid rgba(232, 182, 48, 0.5);
+  border-radius: 22px;
+  color: #efca51;
+  background: rgba(212, 158, 28, 0.12);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.artist-success-note {
+  max-width: 410px;
+}
+
+.artist-success-next {
+  padding: 15px;
+}
+
+.artist-success-next h2 {
+  margin: 0 0 10px;
+  color: #eee8dd;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 19px;
+}
+
+.artist-success-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(217, 180, 103, 0.1);
+}
+
+.artist-success-timeline-item > span {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(223, 177, 48, 0.5);
+  border-radius: 50%;
+  color: #eac244;
+  font-size: 9px;
+}
+
+.artist-success-timeline-item:first-of-type > span {
+  border-color: #7bc052;
+  color: #10220a;
+  background: #7bc052;
+}
+
+.artist-success-timeline-item p {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+}
+
+.artist-success-timeline-item strong {
+  color: #e6dfd2;
+  font-size: 9px;
+}
+
+.artist-success-timeline-item small {
+  color: #a6a095;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.artist-submission-summary {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+}
+
+.artist-submission-summary > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.artist-submission-summary > div > svg {
+  color: #e2b73a;
+}
+
+.artist-submission-summary img {
+  width: 39px;
+  height: 39px;
+  border: 1px solid #d4ad34;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.artist-submission-summary span {
+  display: grid;
+  gap: 3px;
+}
+
+.artist-submission-summary strong {
+  color: #eee8dd;
+  font-size: 9px;
+}
+
+.artist-submission-summary small {
+  color: #a9a397;
+  font-size: 8px;
+}
+
+.artist-success-actions {
+  display: flex;
+  grid-column: 1 / -1;
+  justify-content: center;
+  gap: 10px;
+}
+
+@media (max-width: 1060px) {
+  .artist-registration-container {
+    width: calc(100% - 36px);
+  }
+
+  .artist-register-columns {
+    grid-template-columns: minmax(175px, 0.7fr) minmax(0, 2.1fr);
+  }
+
+  .artist-register-columns > .registration-step-list {
+    grid-column: 1 / -1;
+  }
+
+  .registration-step-list.is-aside {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 10px;
+  }
+
+  .registration-step-list.is-aside h2 {
+    grid-column: 1 / -1;
+  }
+
+  .artist-wizard-columns {
+    grid-template-columns: minmax(165px, 0.7fr) minmax(0, 2.3fr);
+  }
+
+  .artist-wizard-columns > .registration-live-preview {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: left;
+  }
+
+  .registration-live-preview .registration-preview-label,
+  .registration-live-preview .registration-preview-completion {
+    display: none;
+  }
+
+  .registration-preview-photo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .registration-live-preview h2 {
+    margin: 0;
+  }
+
+  .registration-live-preview > p:not(.registration-preview-label) {
+    margin: 0;
+  }
+
+  .registration-preview-status,
+  .registration-preview-plan {
+    margin: 0;
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 700px) {
+  .artist-registration-container {
+    width: calc(100% - 28px);
+  }
+
+  .artist-registration-hero,
+  .artist-registration-hero-content {
+    min-height: 192px;
+  }
+
+  .artist-registration-hero > img {
+    object-position: 63% center;
+  }
+
+  .artist-registration-hero-shade {
+    background: linear-gradient(90deg, rgba(6, 8, 12, 0.96), rgba(6, 8, 12, 0.78) 70%, rgba(6, 8, 12, 0.56));
+  }
+
+  .artist-registration-hero-content {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 9px;
+    padding-top: 81px;
+    padding-bottom: 16px;
+  }
+
+  .artist-registration-hero h1 {
+    font-size: clamp(31px, 8vw, 42px);
+  }
+
+  .artist-registration-hero-content > div > p:last-child {
+    max-width: 450px;
+    margin-top: 5px;
+    font-size: 9px;
+  }
+
+  .artist-registration-benefits {
+    display: none;
+  }
+
+  .artist-registration-progress {
+    grid-template-columns: repeat(6, 95px);
+    gap: 5px;
+    overflow-x: auto;
+    margin-right: -14px;
+    padding: 11px 14px 12px 0;
+    scrollbar-width: thin;
+    scrollbar-color: #9c7d43 #151922;
+  }
+
+  .artist-registration-progress::before {
+    top: 25px;
+    right: auto;
+    left: 30px;
+    width: 475px;
+  }
+
+  .registration-progress-marker {
+    width: 26px;
+    height: 26px;
+  }
+
+  .registration-progress-label {
+    font-size: 8px;
+  }
+
+  .artist-register-columns,
+  .artist-wizard-columns {
+    display: block;
+    padding-top: 10px;
+  }
+
+  .why-register-panel,
+  .registration-step-list,
+  .registration-live-preview {
+    display: none;
+  }
+
+  .artist-registration-panel {
+    padding: 12px;
+  }
+
+  .artist-panel-heading h2 {
+    font-size: 18px;
+  }
+
+  .artist-existing-account {
+    display: none;
+  }
+
+  .artist-registration-form {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .artist-field-wide,
+  .artist-terms-checkbox,
+  .artist-form-error,
+  .artist-form-actions,
+  .artist-create-account-button {
+    grid-column: 1;
+  }
+
+  .artist-category-cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .artist-category-cards button {
+    min-height: 90px;
+    font-size: 10px;
+  }
+
+  .artist-popular-categories h2 {
+    font-size: 17px;
+  }
+
+  .artist-skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artist-project-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) 26px;
+  }
+
+  .artist-project-row .artist-form-field:nth-child(1),
+  .artist-project-row .artist-form-field:nth-child(2) {
+    grid-column: span 1;
+  }
+
+  .artist-project-row .artist-form-field:nth-child(3),
+  .artist-project-row .artist-form-field:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .artist-project-row .artist-remove-project {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .artist-upload-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .artist-membership-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px 8px;
+    padding-top: 8px;
+  }
+
+  .artist-membership-card {
+    min-height: 285px;
+  }
+
+  .artist-membership-benefits {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .artist-membership-benefits strong {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .artist-review-section dl {
+    grid-template-columns: 1fr;
+  }
+
+  .artist-success-content {
+    display: block;
+    padding-top: 12px;
+  }
+
+  .artist-success-main,
+  .artist-success-next,
+  .artist-submission-summary {
+    margin-bottom: 10px;
+  }
+
+  .artist-submission-summary {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .artist-success-actions {
+    flex-direction: column;
+  }
+
+  .artist-success-actions > * {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .artist-registration-container {
+    width: calc(100% - 22px);
+  }
+
+  .artist-registration-hero h1 {
+    font-size: 31px;
+  }
+
+  .artist-registration-eyebrow {
+    font-size: 7px;
+  }
+
+  .artist-registration-hero-content > div > p:last-child {
+    font-size: 8px;
+  }
+
+  .artist-registration-panel {
+    padding: 10px;
+  }
+
+  .artist-panel-heading {
+    gap: 7px;
+  }
+
+  .artist-panel-heading h2 {
+    font-size: 16px;
+  }
+
+  .artist-phone-input {
+    gap: 5px;
+  }
+
+  .artist-category-cards button {
+    min-height: 79px;
+    padding: 5px;
+    font-size: 9px;
+  }
+
+  .artist-upload-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artist-upload-heading {
+    align-items: flex-start;
+  }
+
+  .artist-upload-heading > strong {
+    font-size: 7px;
+  }
+
+  .artist-membership-card {
+    min-height: 300px;
+    padding-inline: 7px;
+  }
+
+  .artist-membership-benefits {
+    gap: 10px;
+    font-size: 7px;
+  }
+
+  .artist-review-section dl > div {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
+  .artist-success-main {
+    padding: 18px 12px;
+  }
+
+  .artist-success-main h2 {
+    font-size: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .artist-registration-page *,
+  .artist-registration-page *::before,
+  .artist-registration-page *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

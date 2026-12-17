@@ -1,0 +1,7 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "./App.css";
+
+:focus-visible {
+  outline: 2px solid #e3c88d;
+  outline-offset: 3px;
+}

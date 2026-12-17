@@ -1,0 +1,870 @@
+.celebrity-profile-page {
+  min-height: 70vh;
+  color: #f3f1eb;
+  background: #0a101a;
+}
+
+.celebrity-profile-container {
+  width: min(1190px, calc(100% - 72px));
+  margin-inline: auto;
+}
+
+.celebrity-profile-hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(217, 180, 103, 0.22);
+  background: #090e17;
+}
+
+.celebrity-profile-hero-image,
+.celebrity-profile-hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.celebrity-profile-hero-image {
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.21;
+  filter: saturate(0.8);
+}
+
+.celebrity-profile-hero-shade {
+  background:
+    linear-gradient(90deg, rgba(7, 10, 15, 0.9), rgba(7, 10, 15, 0.66) 53%, rgba(7, 10, 15, 0.91)),
+    linear-gradient(0deg, #090e17 0%, transparent 68%);
+}
+
+.profile-breadcrumb {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 89px;
+  color: #858b96;
+  font-size: 10px;
+}
+
+.profile-breadcrumb a:hover {
+  color: #e0bc71;
+}
+
+.profile-breadcrumb [aria-current="page"] {
+  color: #ded8cb;
+}
+
+.celebrity-profile-hero-content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr) 230px;
+  align-items: center;
+  gap: 25px;
+  padding: 21px 0 29px;
+}
+
+.celebrity-profile-avatar {
+  width: 220px;
+  height: 270px;
+  border: 1px solid rgba(216, 182, 111, 0.55);
+  border-radius: 3px;
+  object-fit: cover;
+  object-position: center 26%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
+}
+
+.celebrity-profile-intro {
+  min-width: 0;
+}
+
+.celebrity-profile-intro .directory-kicker {
+  color: #d3b16d;
+}
+
+.celebrity-profile-intro h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 11px 0 2px;
+  color: #f6f2e9;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.profile-verified {
+  display: inline-grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 50%;
+  color: #091018;
+  background: #d8b66f;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+}
+
+.celebrity-profile-role {
+  margin: 0;
+  color: #d4d0c8;
+  font-size: 12px;
+}
+
+.celebrity-profile-role span {
+  padding: 0 4px;
+  color: #c8a667;
+}
+
+.celebrity-profile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 13px;
+}
+
+.celebrity-profile-tags span {
+  padding: 5px 10px;
+  border: 1px solid rgba(216, 182, 111, 0.35);
+  border-radius: 20px;
+  color: #e3c77f;
+  background: rgba(179, 133, 52, 0.1);
+  font-size: 9px;
+}
+
+.celebrity-profile-bio {
+  max-width: 600px;
+  margin: 13px 0 15px;
+  color: #b6bbc3;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.celebrity-profile-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.celebrity-profile-stats > div {
+  display: grid;
+  grid-template-columns: 23px 1fr;
+  align-items: center;
+  column-gap: 6px;
+}
+
+.celebrity-profile-stats svg {
+  grid-row: span 2;
+  color: #d8b66f;
+  font-size: 15px;
+}
+
+.celebrity-profile-stats strong {
+  color: #eeeae2;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+}
+
+.celebrity-profile-stats span {
+  color: #959ba4;
+  font-size: 8px;
+}
+
+.celebrity-profile-actions {
+  display: grid;
+  gap: 8px;
+  padding: 11px;
+  border: 1px solid rgba(217, 180, 103, 0.28);
+  border-radius: 3px;
+  background: rgba(6, 9, 14, 0.66);
+}
+
+.profile-primary-action,
+.profile-secondary-action {
+  display: flex;
+  min-height: 39px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid #d5af59;
+  border-radius: 2px;
+  color: #11130f;
+  background: linear-gradient(135deg, #f3d37e, #c99b3e);
+  font-size: 10px;
+  font-weight: 700;
+  transition: filter 160ms ease, color 160ms ease, background 160ms ease;
+}
+
+.profile-primary-action:hover {
+  filter: brightness(1.08);
+}
+
+.profile-secondary-action {
+  border-color: rgba(216, 182, 111, 0.5);
+  color: #e5e0d5;
+  background: transparent;
+  font-weight: 500;
+}
+
+.profile-secondary-action:hover,
+.profile-secondary-action.is-saved {
+  color: #e6ca82;
+  background: rgba(184, 145, 75, 0.12);
+}
+
+.profile-primary-action svg,
+.profile-secondary-action svg {
+  font-size: 11px;
+}
+
+.celebrity-profile-body {
+  padding-top: 20px;
+  padding-bottom: 38px;
+}
+
+.celebrity-profile-tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 0 0 12px;
+  border-bottom: 1px solid rgba(217, 180, 103, 0.22);
+}
+
+.celebrity-profile-tabs button {
+  flex: 0 0 auto;
+  min-width: 112px;
+  height: 37px;
+  padding: 0 13px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  color: #bbb5a9;
+  background: transparent;
+  font-size: 10px;
+  transition: color 160ms ease, background 160ms ease;
+}
+
+.celebrity-profile-tabs button:hover,
+.celebrity-profile-tabs button.is-active {
+  color: #11130f;
+  background: linear-gradient(135deg, #f3d37e, #c99b3e);
+}
+
+.celebrity-profile-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.6fr) minmax(200px, 0.8fr);
+  align-items: start;
+  gap: 13px;
+  margin-top: 14px;
+}
+
+.profile-main-column {
+  display: grid;
+  gap: 13px;
+}
+
+.profile-detail-panel {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid rgba(226, 209, 173, 0.18);
+  border-radius: 3px;
+  background: linear-gradient(145deg, #141922, #0d1118 80%);
+}
+
+.profile-detail-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: #ede9e0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.profile-detail-panel h2 svg {
+  color: #d8b66f;
+  font-size: 13px;
+}
+
+.profile-detail-panel dl {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+}
+
+.profile-detail-panel dl > div {
+  display: grid;
+  grid-template-columns: 95px minmax(0, 1fr);
+  gap: 7px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(217, 180, 103, 0.1);
+  font-size: 9px;
+}
+
+.profile-detail-panel dt {
+  color: #969ba3;
+  font-weight: 400;
+}
+
+.profile-detail-panel dd {
+  margin: 0;
+  color: #e3dfd5;
+}
+
+.profile-detail-panel .profile-panel-subheading {
+  margin-top: 17px;
+}
+
+.profile-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.profile-skill-list span {
+  padding: 6px 9px;
+  border: 1px solid rgba(216, 182, 111, 0.22);
+  border-radius: 20px;
+  color: #d9c18c;
+  background: rgba(176, 132, 54, 0.1);
+  font-size: 8px;
+}
+
+.profile-detail-panel > p {
+  margin: 0;
+  color: #b8bbc0;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.profile-panel-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.profile-panel-heading-row h2 {
+  margin-bottom: 10px;
+}
+
+.profile-panel-heading-row button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  color: #e0bc71;
+  background: transparent;
+  font-size: 9px;
+}
+
+.profile-project-list {
+  display: grid;
+  gap: 7px;
+}
+
+.profile-project-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  border: 1px solid rgba(217, 180, 103, 0.13);
+  background: rgba(6, 9, 14, 0.42);
+}
+
+.profile-project-icon {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(216, 182, 111, 0.27);
+  color: #d8b66f;
+  background: rgba(176, 132, 54, 0.11);
+}
+
+.profile-project-icon svg {
+  font-size: 13px;
+}
+
+.profile-project-card > span:nth-child(2) {
+  display: grid;
+  gap: 3px;
+}
+
+.profile-project-card strong {
+  color: #e7e2d7;
+  font-size: 10px;
+}
+
+.profile-project-card small {
+  color: #969ba3;
+  font-size: 8px;
+}
+
+.profile-project-arrow {
+  margin-left: auto;
+  color: #b18f50;
+  font-size: 9px;
+}
+
+.profile-quick-info > p {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(217, 180, 103, 0.11);
+  color: #999ea7;
+  font-size: 9px;
+}
+
+.profile-quick-info > p strong {
+  color: #e2ddd2;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.profile-quick-info > p .profile-status-available {
+  color: #83c890;
+}
+
+.profile-enquiry-prompt {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid rgba(217, 180, 103, 0.17);
+  text-align: center;
+}
+
+.profile-enquiry-prompt > svg {
+  color: #d8b66f;
+}
+
+.profile-enquiry-prompt p {
+  margin: 7px 0 9px;
+  color: #c6c1b6;
+  font-size: 9px;
+}
+
+.profile-enquiry-prompt button,
+.profile-enquiry-success button {
+  padding: 7px 10px;
+  border: 1px solid rgba(216, 182, 111, 0.5);
+  color: #e0bc71;
+  background: transparent;
+  font-size: 9px;
+}
+
+.profile-enquiry-prompt button:hover,
+.profile-enquiry-success button:hover {
+  color: #11130f;
+  background: #d8b66f;
+}
+
+.profile-tab-content {
+  margin-top: 15px;
+}
+
+.profile-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.profile-portfolio-grid figure {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(217, 180, 103, 0.21);
+  background: #0a0e14;
+}
+
+.profile-portfolio-grid img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+.profile-portfolio-grid figcaption {
+  padding: 8px;
+  color: #c9c4b8;
+  font-size: 9px;
+}
+
+.profile-tab-content .profile-project-list {
+  margin-top: 14px;
+}
+
+.profile-award-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.profile-award-grid article {
+  display: grid;
+  min-height: 120px;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  padding: 13px;
+  border: 1px solid rgba(217, 180, 103, 0.18);
+  background: rgba(176, 132, 54, 0.06);
+  text-align: center;
+}
+
+.profile-award-grid svg {
+  color: #e0bc71;
+  font-size: 18px;
+}
+
+.profile-award-grid strong {
+  color: #e7e2d7;
+  font-size: 10px;
+}
+
+.profile-award-grid span {
+  color: #999ea7;
+  font-size: 8px;
+}
+
+.profile-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 17px;
+  color: #d9b866;
+  font-size: 10px;
+}
+
+.profile-back-link:hover {
+  color: #f0d58f;
+}
+
+.profile-enquiry-backdrop {
+  position: fixed;
+  z-index: 1100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  padding: 24px;
+  background: rgba(1, 3, 7, 0.82);
+  backdrop-filter: blur(5px);
+}
+
+.profile-enquiry-dialog {
+  position: relative;
+  width: min(480px, 100%);
+  padding: 25px;
+  border: 1px solid rgba(217, 180, 103, 0.4);
+  border-radius: 3px;
+  background: linear-gradient(145deg, #171c25, #0d1118);
+  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.54);
+}
+
+.profile-enquiry-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(217, 180, 103, 0.28);
+  color: #ded8cb;
+  background: transparent;
+  font-size: 20px;
+}
+
+.profile-enquiry-dialog h2 {
+  margin: 9px 28px 5px 0;
+  color: #f0ece3;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 30px;
+}
+
+.profile-enquiry-caption {
+  margin: 0 0 16px;
+  color: #a4a8ae;
+  font-size: 10px;
+}
+
+.profile-enquiry-dialog form {
+  display: grid;
+  gap: 12px;
+}
+
+.profile-enquiry-dialog form label {
+  display: grid;
+  gap: 6px;
+  color: #d0cabe;
+  font-size: 10px;
+}
+
+.profile-enquiry-dialog input,
+.profile-enquiry-dialog textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid rgba(217, 180, 103, 0.24);
+  border-radius: 2px;
+  outline: 0;
+  color: #f3f1eb;
+  background: #0a0e14;
+  font: inherit;
+}
+
+.profile-enquiry-dialog input:focus,
+.profile-enquiry-dialog textarea:focus {
+  border-color: #c8a667;
+}
+
+.profile-enquiry-dialog textarea {
+  resize: vertical;
+}
+
+.profile-enquiry-error {
+  margin: 0;
+  color: #f19b8e;
+  font-size: 10px;
+}
+
+.profile-enquiry-dialog form .profile-primary-action {
+  margin-top: 2px;
+  cursor: pointer;
+}
+
+.profile-enquiry-success {
+  display: grid;
+  justify-items: center;
+  padding: 16px 5px 5px;
+  text-align: center;
+}
+
+.profile-enquiry-success > span {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(131, 200, 144, 0.54);
+  border-radius: 50%;
+  color: #83c890;
+}
+
+.profile-enquiry-success h2 {
+  margin: 12px 0 4px;
+}
+
+.profile-enquiry-success p {
+  margin: 0 0 15px;
+  color: #afb3b8;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.talent-profile-not-found {
+  display: grid;
+  min-height: 60vh;
+  align-content: center;
+  justify-items: center;
+  padding: 80px 24px 40px;
+  color: #f3f1eb;
+  background: #0a101a;
+}
+
+.talent-profile-not-found h1 {
+  margin: 12px 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+@media (max-width: 900px) {
+  .celebrity-profile-container {
+    width: calc(100% - 48px);
+  }
+
+  .celebrity-profile-hero-content {
+    grid-template-columns: 175px minmax(0, 1fr);
+    gap: 19px;
+  }
+
+  .celebrity-profile-avatar {
+    width: 175px;
+    height: 225px;
+  }
+
+  .celebrity-profile-actions {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .celebrity-profile-grid {
+    grid-template-columns: minmax(200px, 0.8fr) minmax(0, 1.4fr);
+  }
+
+  .profile-quick-info {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .celebrity-profile-container {
+    width: calc(100% - 32px);
+  }
+
+  .profile-breadcrumb {
+    flex-wrap: wrap;
+    gap: 7px;
+    padding-top: 80px;
+    font-size: 9px;
+  }
+
+  .celebrity-profile-hero-content {
+    grid-template-columns: 93px minmax(0, 1fr);
+    align-items: start;
+    gap: 13px;
+    padding-top: 16px;
+  }
+
+  .celebrity-profile-avatar {
+    width: 93px;
+    height: 122px;
+  }
+
+  .celebrity-profile-intro .directory-kicker {
+    font-size: 7px;
+    letter-spacing: 0.1em;
+  }
+
+  .celebrity-profile-intro h1 {
+    gap: 5px;
+    margin-top: 7px;
+    font-size: clamp(26px, 7vw, 36px);
+    overflow-wrap: anywhere;
+  }
+
+  .profile-verified {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 auto;
+    font-size: 8px;
+  }
+
+  .celebrity-profile-role {
+    font-size: 10px;
+  }
+
+  .celebrity-profile-tags {
+    gap: 4px;
+    margin-top: 7px;
+  }
+
+  .celebrity-profile-tags span {
+    padding: 4px 7px;
+    font-size: 8px;
+  }
+
+  .celebrity-profile-bio {
+    grid-column: 1 / -1;
+    margin: 1px 0 5px;
+    font-size: 10px;
+  }
+
+  .celebrity-profile-stats {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .celebrity-profile-actions {
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .profile-primary-action,
+  .profile-secondary-action {
+    min-height: 36px;
+  }
+
+  .celebrity-profile-body {
+    padding-top: 15px;
+    padding-bottom: 27px;
+  }
+
+  .celebrity-profile-tabs {
+    gap: 4px;
+    margin-right: -16px;
+  }
+
+  .celebrity-profile-tabs button {
+    min-width: auto;
+    height: 34px;
+    padding: 0 10px;
+    font-size: 9px;
+  }
+
+  .celebrity-profile-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .profile-detail-panel {
+    padding: 13px;
+  }
+
+  .profile-quick-info {
+    grid-column: auto;
+  }
+
+  .profile-portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .profile-portfolio-grid img {
+    height: 180px;
+  }
+
+  .profile-award-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-enquiry-backdrop {
+    align-items: end;
+    padding: 12px;
+  }
+
+  .profile-enquiry-dialog {
+    padding: 22px 17px 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celebrity-profile-page *,
+  .celebrity-profile-page *::before,
+  .celebrity-profile-page *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .celebrity-profile-actions,
+  .celebrity-profile-tabs,
+  .profile-back-link {
+    display: none !important;
+  }
+
+  .celebrity-profile-page,
+  .profile-detail-panel {
+    color: #111;
+    background: #fff;
+  }
+}
